@@ -2,9 +2,9 @@
 
 Giữ đúng bốn mục dưới đây. Mỗi mục cần ít nhất 80 ký tự văn xuôi. Bảng, tiêu đề và dòng gợi ý không được tính. Thay các dấu `…` ở chỗ cần điền.
 
-Mã số: …
-Link fork GitHub: …
-Nơi train và thiết bị (CPU/GPU): …
+Mã số: 2A202603199
+Link fork GitHub: https://github.com/hungnguyen67/K5-L2-DAY18-NguyenTuanHung-2A202603199-DomainGapAugmentation
+Nơi train và thiết bị (CPU/GPU): Google Colab; T4 GPU
 
 ## 1. Dữ liệu và rà nhãn
 
@@ -18,10 +18,10 @@ Nơi train và thiết bị (CPU/GPU): …
 
 Domain gap (điểm AP50): …
 
-| Baseline | AP50 thật | AP50 car (ảnh thật) | AP50 person (ảnh thật) | AP50 synth |
-|---|---:|---:|---:|---:|
-| real_only | … | … | … | … |
-| synth_only | … | … | … | … |
+| Baseline   | AP50 thật | AP50 car (ảnh thật) | AP50 person (ảnh thật) | AP50 synth |
+| ---------- | --------: | ------------------: | ---------------------: | ---------: |
+| real_only  |         … |                   … |                      … |          … |
+| synth_only |         … |                   … |                      … |          … |
 
 …
 

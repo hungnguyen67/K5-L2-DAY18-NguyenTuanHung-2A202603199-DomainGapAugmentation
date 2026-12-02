@@ -1,0 +1,10 @@
+{
+  "note": "Giảm synthetic từ 200 xuống 100 để xem một lượng dữ liệu ít hơn có phù hợp hơn.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
